@@ -1,4 +1,4 @@
-![Features](img/image.png)
+![Features](img/img2.png)
 
 # 🎭 Speech Emotion Recognition (SER) System
 
