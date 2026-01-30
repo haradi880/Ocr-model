@@ -1,0 +1,14 @@
+[
+  {
+    "file": "test/sad.wav",
+    "filename": "sad.wav",
+    "predicted_emotion": "sad",
+    "success": true,
+    "confidence": {
+      "euphoric": 0.03,
+      "joyfully": 0.04,
+      "sad": 0.88,
+      "surprised": 0.05
+    }
+  }
+]
